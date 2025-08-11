@@ -39,6 +39,7 @@ Unpivot converts region columns into row values, creating a cleaner, normalized 
   - Load the final output to PowerBI visualization for charts and analysis
 
 📷 Visualization
+Did a simple dashboard which is attached in the file section.
 
 
 
